@@ -1,0 +1,942 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-15",
+  "missions": [
+    {
+      "id": "tm-01",
+      "title": "Где я нахожусь?",
+      "summary": "Пути, текущий каталог и просмотр файлов.",
+      "weekIds": [
+        "w01",
+        "w09"
+      ],
+      "minutes": 6,
+      "brief": "В домашнем каталоге находится папка projects/start. Посмотри, где ты сейчас, найди папку и перейди в неё. Итогом должен стать текущий каталог /home/learner/projects/start. Текст файлов менять не нужно.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/projects": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/projects/start": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/projects/start/README.txt": {
+            "type": "file",
+            "content": "Здесь начинается первый проект.\n",
+            "mode": "644"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "cwd",
+          "expected": "/home/learner/projects/start",
+          "label": "Текущий каталог — projects/start"
+        },
+        {
+          "type": "content",
+          "expected": "Здесь начинается первый проект.\n",
+          "label": "Исходный README сохранён",
+          "path": "/home/learner/projects/start/README.txt"
+        }
+      ],
+      "hints": [
+        "pwd показывает текущий путь, ls — его содержимое.",
+        "cd принимает относительный путь от текущего каталога.",
+        "Из домашней папки выполни cd projects/start."
+      ],
+      "solution": [
+        "pwd",
+        "ls",
+        "cd projects/start",
+        "pwd"
+      ],
+      "explanation": "pwd не перемещает тебя, а показывает положение. cd меняет текущий каталог. Путь projects/start относительный; /home/learner/projects/start — абсолютный. Результат можно получить и несколькими переходами: cd projects, затем cd start."
+    },
+    {
+      "id": "tm-02",
+      "title": "Структура проекта",
+      "summary": "Создай вложенные каталоги одной или несколькими командами.",
+      "weekIds": [
+        "w01",
+        "w09"
+      ],
+      "minutes": 7,
+      "brief": "Подготовь каталоги labs/python/src, labs/python/data и labs/python/reports. Проверь их через ls или find. Допустим любой способ, при котором все три пути существуют как каталоги.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "exists",
+          "expected": "dir",
+          "label": "Создан каталог src",
+          "path": "/home/learner/labs/python/src"
+        },
+        {
+          "type": "exists",
+          "expected": "dir",
+          "label": "Создан каталог data",
+          "path": "/home/learner/labs/python/data"
+        },
+        {
+          "type": "exists",
+          "expected": "dir",
+          "label": "Создан каталог reports",
+          "path": "/home/learner/labs/python/reports"
+        }
+      ],
+      "hints": [
+        "mkdir создаёт каталог, но без -p родительский путь должен существовать.",
+        "mkdir -p создаёт недостающие родительские папки.",
+        "Можно передать mkdir несколько путей через пробел."
+      ],
+      "solution": [
+        "mkdir -p labs/python/src labs/python/data labs/python/reports",
+        "find labs -type d"
+      ],
+      "explanation": "Флаг -p полезен для вложенной структуры и повторного запуска: существующий каталог не считается ошибкой. Проверка оценивает созданные папки, поэтому последовательность обычных mkdir тоже подходит."
+    },
+    {
+      "id": "tm-03",
+      "title": "Первая заметка",
+      "summary": "Создай текстовый файл через перенаправление.",
+      "weekIds": [
+        "w01",
+        "w07"
+      ],
+      "minutes": 6,
+      "brief": "В каталоге notes создай plan.txt с одной строкой: Сегодня изучаю Linux. Строка должна завершаться переводом строки. Затем прочитай файл. Устанавливать редактор в тренажёре не требуется.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/notes": {
+            "type": "dir",
+            "mode": "755"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "content",
+          "expected": "Сегодня изучаю Linux.\n",
+          "label": "В plan.txt записана нужная строка",
+          "path": "/home/learner/notes/plan.txt"
+        },
+        {
+          "type": "lines",
+          "expected": 1,
+          "label": "В заметке одна строка",
+          "path": "/home/learner/notes/plan.txt"
+        }
+      ],
+      "hints": [
+        "echo выводит текст; > записывает вывод в файл.",
+        "Заключи текст с пробелами в кавычки.",
+        "echo \"Сегодня изучаю Linux.\" > notes/plan.txt"
+      ],
+      "solution": [
+        "echo \"Сегодня изучаю Linux.\" > notes/plan.txt",
+        "cat notes/plan.txt"
+      ],
+      "explanation": "Перенаправление выполняет оболочка: вывод echo попадает в файл. > заменяет прежнее содержимое. echo по умолчанию добавляет перевод строки — это удобно для текстовых файлов и последующей обработки."
+    },
+    {
+      "id": "tm-04",
+      "title": "Пробелы и скрытые имена",
+      "summary": "Используй кавычки и посмотри скрытый файл.",
+      "weekIds": [
+        "w07",
+        "w09"
+      ],
+      "minutes": 7,
+      "brief": "В папке notes есть скрытый файл .hint. Сохрани его содержимое без изменений в новый файл notes/my note.txt. Пробел в имени — часть имени файла. Исходный .hint должен остаться.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/notes": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/notes/.hint": {
+            "type": "file",
+            "content": "Путь с пробелом нужно заключить в кавычки.\n",
+            "mode": "644"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "content",
+          "expected": "Путь с пробелом нужно заключить в кавычки.\n",
+          "label": "Новый файл с пробелом содержит подсказку",
+          "path": "/home/learner/notes/my note.txt"
+        },
+        {
+          "type": "content",
+          "expected": "Путь с пробелом нужно заключить в кавычки.\n",
+          "label": "Исходный скрытый файл сохранён",
+          "path": "/home/learner/notes/.hint"
+        }
+      ],
+      "hints": [
+        "ls -a показывает имена, начинающиеся с точки.",
+        "cat умеет прочитать .hint; вывод можно перенаправить.",
+        "cat notes/.hint > \"notes/my note.txt\""
+      ],
+      "solution": [
+        "ls -a notes",
+        "cat notes/.hint > \"notes/my note.txt\"",
+        "cat \"notes/my note.txt\""
+      ],
+      "explanation": "Кавычки объединяют слова в один аргумент. Они не входят в имя файла. Точка в начале имени обычно скрывает его в обычном просмотре, но не запрещает чтение и не шифрует содержимое."
+    },
+    {
+      "id": "tm-05",
+      "title": "Сохрани исходные данные",
+      "summary": "Копирование перед анализом.",
+      "weekIds": [
+        "w07",
+        "w24",
+        "w50"
+      ],
+      "minutes": 7,
+      "brief": "Создай папку backup и скопируй туда data/events.log. Содержимое исходного файла и копии должно совпадать с выданными данными. Пока работаем только с учебной копией.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/data": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/data/events.log": {
+            "type": "file",
+            "content": "INFO start\nERROR bad input\nINFO finished\n",
+            "mode": "644"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "content",
+          "expected": "INFO start\nERROR bad input\nINFO finished\n",
+          "label": "Копия сохранена в backup/events.log",
+          "path": "/home/learner/backup/events.log"
+        },
+        {
+          "type": "content",
+          "expected": "INFO start\nERROR bad input\nINFO finished\n",
+          "label": "Исходный журнал не изменён",
+          "path": "/home/learner/data/events.log"
+        }
+      ],
+      "hints": [
+        "Сначала подготовь каталог назначения.",
+        "cp принимает сначала источник, затем назначение.",
+        "mkdir backup, затем cp data/events.log backup/"
+      ],
+      "solution": [
+        "mkdir backup",
+        "cp data/events.log backup/",
+        "cat backup/events.log"
+      ],
+      "explanation": "Копирование создаёт отдельный файл. Последующая запись в копию не меняет оригинал. В реальной работе с доказательствами дополнительно фиксируют источник, время, контрольную сумму и порядок обработки."
+    },
+    {
+      "id": "tm-06",
+      "title": "Переименуй готовую работу",
+      "summary": "Перемещение файла и сохранение содержимого.",
+      "weekIds": [
+        "w07",
+        "w09"
+      ],
+      "minutes": 6,
+      "brief": "Черновик draft.txt уже готов. Перенеси его в reports/final.txt. В конце по прежнему имени draft.txt файла быть не должно, а содержимое отчёта должно сохраниться.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/draft.txt": {
+            "type": "file",
+            "content": "Результат проверки: ошибок нет.\n",
+            "mode": "644"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "content",
+          "expected": "Результат проверки: ошибок нет.\n",
+          "label": "Итоговый отчёт находится в reports/final.txt",
+          "path": "/home/learner/reports/final.txt"
+        },
+        {
+          "type": "notExists",
+          "expected": null,
+          "label": "Старое имя draft.txt отсутствует",
+          "path": "/home/learner/draft.txt"
+        }
+      ],
+      "hints": [
+        "Создай папку reports.",
+        "mv умеет одновременно перенести и переименовать файл.",
+        "mv draft.txt reports/final.txt"
+      ],
+      "solution": [
+        "mkdir reports",
+        "mv draft.txt reports/final.txt",
+        "ls reports"
+      ],
+      "explanation": "В отличие от копирования перемещение убирает прежний путь. Перед командой проверь источник и назначение. Здесь состояние проверяется после действия: отчёт существует, а старого имени больше нет."
+    },
+    {
+      "id": "tm-07",
+      "title": "Удали только временное",
+      "summary": "Различай рабочие и временные каталоги.",
+      "weekIds": [
+        "w09",
+        "w10"
+      ],
+      "minutes": 7,
+      "brief": "В scratch лежат временные файлы, а в project — нужная программа. Удали каталог scratch вместе с его содержимым. Файл project/main.py должен остаться без изменений. Удаление относится только к виртуальным учебным данным.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/scratch": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/scratch/cache": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/scratch/cache/item.txt": {
+            "type": "file",
+            "content": "temporary\n",
+            "mode": "644"
+          },
+          "/home/learner/scratch/run.log": {
+            "type": "file",
+            "content": "temporary log\n",
+            "mode": "644"
+          },
+          "/home/learner/project": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/project/main.py": {
+            "type": "file",
+            "content": "print(\"Готово\")\n",
+            "mode": "644"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "notExists",
+          "expected": null,
+          "label": "Временный каталог scratch удалён",
+          "path": "/home/learner/scratch"
+        },
+        {
+          "type": "content",
+          "expected": "print(\"Готово\")\n",
+          "label": "Рабочая программа сохранена",
+          "path": "/home/learner/project/main.py"
+        }
+      ],
+      "hints": [
+        "Сначала посмотри структуру: find . -type f.",
+        "Для каталога rm требует флаг -r.",
+        "rm -r scratch"
+      ],
+      "solution": [
+        "find . -type f",
+        "rm -r scratch",
+        "ls project"
+      ],
+      "explanation": "Удаление каталога затрагивает вложенные файлы. Сначала уточни путь, затем выполняй действие. В тренажёре можно сбросить миссию; в настоящем терминале обычный rm не перемещает файлы в корзину."
+    },
+    {
+      "id": "tm-08",
+      "title": "Выдели ошибки из журнала",
+      "summary": "Поиск строк и сохранение результата.",
+      "weekIds": [
+        "w10",
+        "w24",
+        "w48"
+      ],
+      "minutes": 8,
+      "brief": "В logs/app.log пять событий. Сохрани только строки, содержащие ERROR, в errors.txt. Порядок событий и исходный журнал должны сохраниться.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/logs": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/logs/app.log": {
+            "type": "file",
+            "content": "INFO service started\nERROR invalid row\nWARN retry scheduled\nERROR timeout\nINFO service stopped\n",
+            "mode": "644"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "content",
+          "expected": "ERROR invalid row\nERROR timeout\n",
+          "label": "В errors.txt только две строки ERROR",
+          "path": "/home/learner/errors.txt"
+        },
+        {
+          "type": "content",
+          "expected": "INFO service started\nERROR invalid row\nWARN retry scheduled\nERROR timeout\nINFO service stopped\n",
+          "label": "Исходный журнал сохранён",
+          "path": "/home/learner/logs/app.log"
+        }
+      ],
+      "hints": [
+        "grep выбирает строки по шаблону.",
+        "grep ERROR logs/app.log выводит подходящие строки.",
+        "Добавь > errors.txt, чтобы сохранить вывод."
+      ],
+      "solution": [
+        "grep ERROR logs/app.log > errors.txt",
+        "cat errors.txt"
+      ],
+      "explanation": "Поиск не изменяет исходные данные. При сохранении в другой файл остаётся воспроизводимый результат. ERROR здесь обычная текстовая метка; сама по себе она не доказывает инцидент безопасности."
+    },
+    {
+      "id": "tm-09",
+      "title": "Дополняй журнал работы",
+      "summary": "Разница между заменой и добавлением.",
+      "weekIds": [
+        "w07",
+        "w09",
+        "w24"
+      ],
+      "minutes": 7,
+      "brief": "Создай status.txt ровно с тремя строками: Среда готова / Файл запущен / Результат проверен. Каждая фраза находится на своей строке. Начни первую запись через >, затем добавляй через >>.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "content",
+          "expected": "Среда готова\nФайл запущен\nРезультат проверен\n",
+          "label": "Все три записи сохранены в правильном порядке",
+          "path": "/home/learner/status.txt"
+        },
+        {
+          "type": "lines",
+          "expected": 3,
+          "label": "В файле три строки",
+          "path": "/home/learner/status.txt"
+        }
+      ],
+      "hints": [
+        "> заменяет содержимое файла, >> добавляет в конец.",
+        "После первой записи используй >> для следующих строк.",
+        "echo \"Файл запущен\" >> status.txt"
+      ],
+      "solution": [
+        "echo \"Среда готова\" > status.txt",
+        "echo \"Файл запущен\" >> status.txt",
+        "echo \"Результат проверен\" >> status.txt",
+        "cat status.txt"
+      ],
+      "explanation": "Если использовать > для каждой записи, останется только последняя. >> сохраняет прежний текст и добавляет новый вывод. После серии операций полезно проверить весь файл, а не только последнюю команду."
+    },
+    {
+      "id": "tm-10",
+      "title": "Посчитай выбранные события",
+      "summary": "Соедини команды конвейером.",
+      "weekIds": [
+        "w17",
+        "w24",
+        "w48"
+      ],
+      "minutes": 8,
+      "brief": "Сохрани в error-count.txt количество строк ERROR из logs/app.log. В итоговом файле должно быть только число и перевод строки — без имени файла и без самих событий.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/logs": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/logs/app.log": {
+            "type": "file",
+            "content": "INFO ready\nERROR invalid json\nERROR timeout\nINFO retry\nERROR denied\n",
+            "mode": "644"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "content",
+          "expected": "3\n",
+          "label": "В error-count.txt записано число 3",
+          "path": "/home/learner/error-count.txt"
+        },
+        {
+          "type": "content",
+          "expected": "INFO ready\nERROR invalid json\nERROR timeout\nINFO retry\nERROR denied\n",
+          "label": "Исходный журнал не изменён",
+          "path": "/home/learner/logs/app.log"
+        }
+      ],
+      "hints": [
+        "Сначала выбери строки через grep.",
+        "| передаёт вывод первой команды второй; wc -l считает переводы строк.",
+        "grep ERROR logs/app.log | wc -l > error-count.txt"
+      ],
+      "solution": [
+        "grep ERROR logs/app.log | wc -l > error-count.txt",
+        "cat error-count.txt"
+      ],
+      "explanation": "Конвейер передаёт текст между программами. wc -l считает символы перевода строки. Команда grep выводит каждое найденное событие отдельной завершённой строкой, поэтому здесь счётчик совпадает с количеством событий."
+    },
+    {
+      "id": "tm-11",
+      "title": "Начало и конец файла",
+      "summary": "Выбери небольшие фрагменты данных.",
+      "weekIds": [
+        "w10",
+        "w24"
+      ],
+      "minutes": 7,
+      "brief": "В events.log восемь строк. Сохрани первые две в first.txt, а последние две — в last.txt. Используй просмотр фрагментов, чтобы не выводить весь большой журнал.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/events.log": {
+            "type": "file",
+            "content": "event-1\nevent-2\nevent-3\nevent-4\nevent-5\nevent-6\nevent-7\nevent-8\n",
+            "mode": "644"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "content",
+          "expected": "event-1\nevent-2\n",
+          "label": "Сохранены первые две строки",
+          "path": "/home/learner/first.txt"
+        },
+        {
+          "type": "content",
+          "expected": "event-7\nevent-8\n",
+          "label": "Сохранены последние две строки",
+          "path": "/home/learner/last.txt"
+        }
+      ],
+      "hints": [
+        "head показывает начало, tail — конец.",
+        "Флаг -n задаёт количество строк.",
+        "head -n 2 events.log > first.txt; вторую команду введи отдельной строкой."
+      ],
+      "solution": [
+        "head -n 2 events.log > first.txt",
+        "tail -n 2 events.log > last.txt",
+        "cat first.txt last.txt"
+      ],
+      "explanation": "Просмотр начала полезен для формата данных, конца — для последних записей. Это ещё не полный анализ файла: нужное событие может находиться в середине. Для выбора по содержимому используй поиск."
+    },
+    {
+      "id": "tm-12",
+      "title": "Найди файлы по имени",
+      "summary": "Поиск путей внутри дерева каталогов.",
+      "weekIds": [
+        "w09",
+        "w10",
+        "w50"
+      ],
+      "minutes": 8,
+      "brief": "Найди все обычные файлы с окончанием .log внутри logs, включая вложенные каталоги, и сохрани их пути в log-files.txt. Для одинакового результата начни поиск с относительного пути logs.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/logs": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/logs/api": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/logs/system": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/logs/api/access.log": {
+            "type": "file",
+            "content": "GET /notes\n",
+            "mode": "644"
+          },
+          "/home/learner/logs/api/error.log": {
+            "type": "file",
+            "content": "ERROR test\n",
+            "mode": "644"
+          },
+          "/home/learner/logs/system/boot.log": {
+            "type": "file",
+            "content": "boot complete\n",
+            "mode": "644"
+          },
+          "/home/learner/logs/system/readme.txt": {
+            "type": "file",
+            "content": "description\n",
+            "mode": "644"
+          },
+          "/home/learner/docs": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/docs/outside.log": {
+            "type": "file",
+            "content": "outside scope\n",
+            "mode": "644"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "content",
+          "expected": "logs/api/access.log\nlogs/api/error.log\nlogs/system/boot.log\n",
+          "label": "Найдены три нужных пути только внутри logs",
+          "path": "/home/learner/log-files.txt"
+        }
+      ],
+      "hints": [
+        "find обходит выбранное дерево каталогов.",
+        "-type f выбирает файлы; -name задаёт шаблон имени.",
+        "find logs -type f -name \"*.log\" > log-files.txt"
+      ],
+      "solution": [
+        "find logs -type f -name \"*.log\" > log-files.txt",
+        "cat log-files.txt"
+      ],
+      "explanation": "Поиск имени и поиск текста — разные задачи. find отбирает пути, grep исследует содержимое. Кавычки передают *.log самой программе find. Для переносимых отчётов в реальном Linux порядок можно явно закрепить через sort."
+    },
+    {
+      "id": "tm-13",
+      "title": "Собери сводку",
+      "summary": "Сортировка и подсчёт повторов.",
+      "weekIds": [
+        "w17",
+        "w24",
+        "w49"
+      ],
+      "minutes": 9,
+      "brief": "В levels.txt находится по одной метке события на строке. Получи counts.txt со сводкой по каждой метке: ERROR — 3, INFO — 1, WARN — 2. Для формата используй вывод uniq -c после сортировки.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/levels.txt": {
+            "type": "file",
+            "content": "WARN\nERROR\nWARN\nINFO\nERROR\nERROR\n",
+            "mode": "644"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "content",
+          "expected": "      3 ERROR\n      1 INFO\n      2 WARN\n",
+          "label": "В counts.txt правильные частоты трёх меток",
+          "path": "/home/learner/counts.txt"
+        }
+      ],
+      "hints": [
+        "uniq объединяет только соседние одинаковые строки.",
+        "Сначала sort, затем uniq -c.",
+        "sort levels.txt | uniq -c > counts.txt"
+      ],
+      "solution": [
+        "sort levels.txt | uniq -c > counts.txt",
+        "cat counts.txt"
+      ],
+      "explanation": "Одинаковые строки должны оказаться рядом, поэтому перед uniq нужен sort. -c добавляет число повторов. Сводка показывает частоты, но теряет исходный временной порядок: для расследования сохрани и первоначальные события."
+    },
+    {
+      "id": "tm-14",
+      "title": "Права владельца",
+      "summary": "Пойми числовой режим доступа.",
+      "weekIds": [
+        "w10",
+        "w44"
+      ],
+      "minutes": 9,
+      "brief": "Учебная заметка private/notes.txt должна читаться и изменяться только владельцем: режим 600. Для каталога private установи 700. У скрипта scripts/check.sh владельцу нужны чтение, запись и выполнение: тоже 700. Сам скрипт запускать в тренажёре не нужно.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/private": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/private/notes.txt": {
+            "type": "file",
+            "content": "Учебная заметка без секретов.\n",
+            "mode": "644"
+          },
+          "/home/learner/scripts": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/scripts/check.sh": {
+            "type": "file",
+            "content": "#!/bin/sh\necho ready\n",
+            "mode": "644"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "mode",
+          "expected": "600",
+          "label": "У заметки режим 600",
+          "path": "/home/learner/private/notes.txt"
+        },
+        {
+          "type": "mode",
+          "expected": "700",
+          "label": "У каталога private режим 700",
+          "path": "/home/learner/private"
+        },
+        {
+          "type": "mode",
+          "expected": "700",
+          "label": "У скрипта режим 700",
+          "path": "/home/learner/scripts/check.sh"
+        },
+        {
+          "type": "content",
+          "expected": "Учебная заметка без секретов.\n",
+          "label": "Содержимое заметки сохранено",
+          "path": "/home/learner/private/notes.txt"
+        }
+      ],
+      "hints": [
+        "Чтение — 4, запись — 2, выполнение/проход — 1.",
+        "Три цифры относятся к владельцу, группе и остальным.",
+        "chmod 600 private/notes.txt; остальные изменения выполни отдельными строками."
+      ],
+      "solution": [
+        "chmod 600 private/notes.txt",
+        "chmod 700 private",
+        "chmod 700 scripts/check.sh",
+        "ls -l private",
+        "ls -l scripts"
+      ],
+      "explanation": "600 = 6 для владельца (4 + 2), 0 для группы, 0 для остальных. Для каталога x означает возможность прохода через него, а не запуск. Тренажёр показывает все биты, но проверяет доступ только одного владельца; группы и ACL изучаются на ПК."
+    },
+    {
+      "id": "tm-15",
+      "title": "Исправь причину отказа",
+      "summary": "Диагностика прав и поиск без учёта регистра.",
+      "weekIds": [
+        "w10",
+        "w44",
+        "w48"
+      ],
+      "minutes": 10,
+      "brief": "У файла secure/events.log сброшены права (000), поэтому его нельзя прочитать. Верни владельцу чтение и запись режимом 600. После этого сохрани в reports/errors.txt обе строки с error независимо от регистра. Права самого каталога менять не нужно.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/secure": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/secure/events.log": {
+            "type": "file",
+            "content": "INFO started\nError missing file\nINFO recovered\nerror invalid row\n",
+            "mode": "000"
+          },
+          "/home/learner/reports": {
+            "type": "dir",
+            "mode": "755"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "mode",
+          "expected": "600",
+          "label": "Владельцу восстановлены права 600",
+          "path": "/home/learner/secure/events.log"
+        },
+        {
+          "type": "content",
+          "expected": "Error missing file\nerror invalid row\n",
+          "label": "Выбраны обе строки независимо от регистра",
+          "path": "/home/learner/reports/errors.txt"
+        },
+        {
+          "type": "content",
+          "expected": "INFO started\nError missing file\nINFO recovered\nerror invalid row\n",
+          "label": "Оригинал не изменён",
+          "path": "/home/learner/secure/events.log"
+        }
+      ],
+      "hints": [
+        "ls -l secure покажет режим файла.",
+        "Владелец может изменить режим через chmod; для чтения нужен бит 4.",
+        "После chmod 600 используй grep -i error secure/events.log > reports/errors.txt."
+      ],
+      "solution": [
+        "ls -l secure",
+        "chmod 600 secure/events.log",
+        "grep -i error secure/events.log > reports/errors.txt",
+        "cat reports/errors.txt"
+      ],
+      "explanation": "Ошибка доступа относится к правам, а не к содержимому журнала. Здесь исправление ограничено конкретным учебным файлом. -i меняет сравнение шаблона, но сохраняет исходные буквы выбранных строк в отчёте."
+    },
+    {
+      "id": "tm-16",
+      "title": "Мини-зачёт: отчёт по журналу",
+      "summary": "Объедини структуру, копирование, поиск, сводку и права.",
+      "weekIds": [
+        "w26",
+        "w48",
+        "w53"
+      ],
+      "minutes": 15,
+      "brief": "Подготовь work/archive и work/reports. Скопируй incoming/events.log в архив без изменений. В work/reports/summary.txt сохрани частоты только ERROR и WARN в формате sort | uniq -c. В work/reports/total.txt запиши общее число строк исходного файла. У summary.txt установи режим 600. Исходные данные должны остаться. Можно применять любые поддерживаемые команды, которые дают нужный результат.",
+      "seed": {
+        "cwd": "/home/learner",
+        "files": {
+          "/home/learner": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/incoming": {
+            "type": "dir",
+            "mode": "755"
+          },
+          "/home/learner/incoming/events.log": {
+            "type": "file",
+            "content": "INFO\nERROR\nWARN\nERROR\nINFO\nWARN\nERROR\n",
+            "mode": "644"
+          }
+        }
+      },
+      "goals": [
+        {
+          "type": "content",
+          "expected": "INFO\nERROR\nWARN\nERROR\nINFO\nWARN\nERROR\n",
+          "label": "Архив содержит неизменённый исходный журнал",
+          "path": "/home/learner/work/archive/events.log"
+        },
+        {
+          "type": "content",
+          "expected": "INFO\nERROR\nWARN\nERROR\nINFO\nWARN\nERROR\n",
+          "label": "Исходные данные сохранены",
+          "path": "/home/learner/incoming/events.log"
+        },
+        {
+          "type": "content",
+          "expected": "      3 ERROR\n      2 WARN\n",
+          "label": "Сводка содержит ERROR — 3 и WARN — 2",
+          "path": "/home/learner/work/reports/summary.txt"
+        },
+        {
+          "type": "content",
+          "expected": "7\n",
+          "label": "Общее число строк — 7",
+          "path": "/home/learner/work/reports/total.txt"
+        },
+        {
+          "type": "mode",
+          "expected": "600",
+          "label": "Отчёт доступен владельцу по режиму 600",
+          "path": "/home/learner/work/reports/summary.txt"
+        }
+      ],
+      "hints": [
+        "Раздели задачу на каталоги, копию, две сводки и права.",
+        "Для выбора двух меток можно использовать grep с шаблоном \"ERROR|WARN\".",
+        "Фильтр передай в sort | uniq -c; общее число получи через cat incoming/events.log | wc -l."
+      ],
+      "solution": [
+        "mkdir -p work/archive work/reports",
+        "cp incoming/events.log work/archive/",
+        "grep \"ERROR|WARN\" incoming/events.log | sort | uniq -c > work/reports/summary.txt",
+        "cat incoming/events.log | wc -l > work/reports/total.txt",
+        "chmod 600 work/reports/summary.txt",
+        "cat work/reports/summary.txt",
+        "cat work/reports/total.txt"
+      ],
+      "explanation": "Этот зачёт проверяет несколько действий на одних данных. Архив сохраняет исходный материал, фильтр определяет выбранную часть, сводка агрегирует её, а total позволяет заметить потерянные строки. Объясни, почему частоты ERROR и WARN в сумме меньше общего числа. Затем повтори задачу на компьютере с другим учебным журналом."
+    }
+  ]
+}

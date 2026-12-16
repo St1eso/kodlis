@@ -1,0 +1,398 @@
+{
+  "updatedAt": "2026-12-15",
+  "market": "Подборка для покупки в России. Проверенные предложения в рублях; доставка не включена.",
+  "intro": "Для курса достаточно одной обычной бумажной колоды с 52 картами. Если занимаешься регулярно, полезнее иметь две одинаковые рабочие колоды и чередовать их, чем сразу покупать редкий выпуск: например, набор Bicycle Standard red + blue стоит в проверенной карточке 1 019 ₽ за обе колоды. Начать можно и с одной Tally-Ho Circle Back за 649 ₽. Все варианты ниже — альтернативы под задачу и бюджет, покупать их по очереди не нужно. Дорогой рисунок, фольга и коробка не заменяют тренировку. Цены и доступность — снимок карточек продавцов на 15 декабря 2026 года; перед заказом сверь версию, выбранный цвет и итоговую стоимость. Это подборка по проверенным источникам, без личного сравнительного тестирования колод.",
+  "tiers": [
+    {
+      "id": "budget",
+      "title": "Одна рабочая колода",
+      "budget": "До 700 ₽",
+      "minPrice": 0,
+      "maxPrice": 700
+    },
+    {
+      "id": "balanced",
+      "title": "Регулярная практика",
+      "budget": "701–1 500 ₽",
+      "minPrice": 701,
+      "maxPrice": 1500
+    },
+    {
+      "id": "design",
+      "title": "Дизайн под свою задачу",
+      "budget": "1 501–3 000 ₽",
+      "minPrice": 1501,
+      "maxPrice": 3000
+    },
+    {
+      "id": "collectible",
+      "title": "Коллекция по желанию",
+      "budget": "От 3 001 ₽",
+      "minPrice": 3001,
+      "maxPrice": null
+    }
+  ],
+  "purposes": [
+    {
+      "id": "training",
+      "title": "Первые тренировки"
+    },
+    {
+      "id": "magic",
+      "title": "Фокусы"
+    },
+    {
+      "id": "cardistry",
+      "title": "Кардистри"
+    },
+    {
+      "id": "collecting",
+      "title": "Коллекция и подарок"
+    }
+  ],
+  "tips": [
+    {
+      "title": "Разумный первый комплект",
+      "body": "Начни с одной доступной колоды Bicycle Standard или Tally-Ho Circle Back. При регулярной практике добавь вторую такую же: одна отдыхает в коробке, пока ты работаешь другой. Набор из двух Standard — отдельная покупка вместо двух одиночных колод, а не обязательное дополнение к ним. Коврик можно заменить ровной чистой тканью; специальный зажим и витрина для первых уроков не нужны."
+    },
+    {
+      "title": "Poker — это размер, Standard Index — размер обозначений",
+      "body": "Для учебного маршрута ориентир — обычный poker-size около 63,5 × 88,9 мм и привычные масти с достоинствами. Более узкий bridge-size бывает удобен небольшим рукам, но ощущается иначе. Jumbo Index означает крупные обозначения, а не увеличенную карту. Для фокусов курса оставь ровно 52 обычные карты; джокеры, рекламные карты и дубликаты храни отдельно."
+    },
+    {
+      "title": "Бумага с покрытием и 100% пластик",
+      "body": "У бумажной колоды внутри картон, даже если продавец пишет «с пластиковым покрытием». Именно такие колоды выбраны здесь для вееров, двойного переворота и привычного поведения при сгибе. Полностью пластиковая колода — другой материал: например, Bicycle Prestige прямо заявлена производителем как 100% plastic. Она пригодна для своих задач, но не является обязательным улучшением учебной бумажной колоды. Слова «пластиковое покрытие» и «100% пластик» нельзя считать одинаковыми."
+    },
+    {
+      "title": "Что дают картон и покрытие",
+      "body": "Основа карты влияет на толщину и упругость, а поверхность — на скольжение. Air-Cushion и Linoid — названия покрытий; Crushed Stock означает прессованный, более тонкий картон. Это ориентиры ощущения, а не уровни мастерства. Если знакомый веер не получается, сначала проверь чистоту рук, ровность колоды и давление пальца. Другой ценник сам по себе проблему не диагностирует."
+    },
+    {
+      "title": "Колода для фокусов",
+      "body": "Удобный начальный вариант — читаемые индексы, одинаковые рубашки и белая рамка. Зрителю проще запомнить карту, а тебе — заметить расхождение двойки на тренировке. Трюковые, укороченные и маркированные колоды для этого курса не требуются. Не путай обычную Supreme Line с Short Deck, Blank Face или специальным набором gaff-карт той же линейки."
+    },
+    {
+      "title": "Колода для кардистри",
+      "body": "В кардистри важны удобство хвата и то, как рисунок читается в движении. Tally-Ho Circle уже подходит для работы с пакетами; Orbit × Tally-Ho — вариант с тонким картоном и другим оформлением, когда понятно, зачем он тебе. Некоторые специальные кардистри-колоды имеют одинаковые лица без мастей: перед покупкой проверь комплект, потому что фокусы на выбор и название карты с ними не повторить."
+    },
+    {
+      "title": "Когда стоит потратиться на замену",
+      "body": "Сначала дай влажной от рук колоде отдохнуть в сухом месте и проверь её на следующей короткой тренировке. Если карты всё ещё слипаются, отдельная карта сильно загнута или одна рубашка заметно отличается от остальных, используй такой комплект для отдельных движений и возьми ровную полную колоду для показа. Проверка состояния полезнее фиксированного правила «новая колода раз в месяц»."
+    },
+    {
+      "title": "Коллекция — отдельная цель",
+      "body": "У Piracy доплата связана с авторским рисунком и фольгой на самих картах. Это разумный выбор, если тебе нравится предмет и бюджет уже выделен на коллекцию. Для освоения новых приёмов оставь расходную рабочую колоду. Уровень курса не требует переходить в следующий ценовой сегмент."
+    },
+    {
+      "title": "Сравнивай полную покупку",
+      "body": "Проверь, указана цена одной колоды или набора, входят ли доставка и дополнительные услуги. Наличие относится к конкретной карточке на дату проверки. У одиночной Bicycle Standard продавец просит выбрать цвет; его отдельный остаток нужно сверить. В карточке Supreme Line поле размера у продавца противоречиво, поэтому для неё отдельно указан вопрос к комплектации."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bicycle / Cardtopia — бумажный Standard Rider Back и Air Cushion Finish",
+      "url": "https://cardtopia.com/eu-en/copy-of-standard-rider-back-2-pack/"
+    },
+    {
+      "title": "Cartamundi — Tally-Ho, бумажная основа, Linoid и рисунки рубашек",
+      "url": "https://cartamundi.com/en/playing-card-brands/tally-ho/"
+    },
+    {
+      "title": "DiFattaMagic — обычная Bicycle Supreme Line, Crushed Stock и Air Cushion",
+      "url": "https://difattamagic.com/bicycle-supreme-line-cf.html"
+    },
+    {
+      "title": "Bicycle / Cardtopia — Prestige как пример 100% пластика",
+      "url": "https://cardtopia.com/na-en/bicycle-prestige-plastic-playing-cards-black/"
+    },
+    {
+      "title": "52Kards — хранение и уход за бумажной колодой",
+      "url": "https://shop.52kards.com/blogs/posts/playing-card-maintenance-101"
+    }
+  ],
+  "products": [
+    {
+      "id": "cards-bicycle-standard",
+      "name": "Bicycle Standard / Rider Back, Standard Index — 1 колода",
+      "tier": "budget",
+      "purpose": "Первые тренировки · фокусы · базовое кардистри",
+      "purposes": [
+        "training",
+        "magic",
+        "cardistry"
+      ],
+      "price": 699,
+      "currency": "RUB",
+      "priceNote": "Цена за одну колоду; красную или синюю рубашку выбирают в карточке. Бонусные специальные карты в учебные 52 не включай.",
+      "merchant": "Магазинчик карт Моряка",
+      "url": "https://gambler-z.ru/shop/bicycle-standard/",
+      "sourceURL": "https://gambler-z.ru/shop/bicycle-standard/",
+      "asOf": "2026-12-15",
+      "availability": "Есть цена и возможность добавить в корзину после выбора цвета; отдельный остаток каждого цвета не показан.",
+      "format": "Poker-size · Standard Index · 52 основные карты",
+      "material": "Бумажный картон с покрытием",
+      "finish": "Air-Cushion Finish",
+      "who": "Хочется начать с одной знакомой рабочей колоды и пройти весь курс.",
+      "why": "Обычная рубашка Rider Back с белой рамкой и читаемые лица подходят для первых хватов, вееров, ключевой карты и двойного переворота. Одну и ту же модель можно использовать и для упражнений, и для небольшого домашнего показа.",
+      "tradeoff": "Бумажная колода изнашивается при сгибах и контакте с влагой. Бонусы магазина — дубликат, пустая карта и double back — не нужны для новых уроков; убери их до проверки комплектности. Дорогая версия Standard для перехода к фокусам не требуется.",
+      "sources": [
+        {
+          "title": "Магазинчик карт Моряка — Standard, цена 699 ₽, выбор цвета и комплект бонусов",
+          "url": "https://gambler-z.ru/shop/bicycle-standard/"
+        },
+        {
+          "title": "Bicycle / Cardtopia — Standard Rider Back, бумажная основа и Air Cushion",
+          "url": "https://cardtopia.com/eu-en/copy-of-standard-rider-back-2-pack/"
+        }
+      ]
+    },
+    {
+      "id": "cards-tally-ho-circle-red",
+      "name": "Tally-Ho Circle Back — Red, Standard Index",
+      "tier": "budget",
+      "purpose": "Первые тренировки · кардистри · фокусы",
+      "purposes": [
+        "training",
+        "cardistry",
+        "magic"
+      ],
+      "price": 649,
+      "currency": "RUB",
+      "priceNote": "Цена выбранного красного варианта, одна колода.",
+      "merchant": "CCCSTORE",
+      "url": "https://cccstore.ru/product/karty-tally-ho-circle/",
+      "sourceURL": "https://cccstore.ru/product/karty-tally-ho-circle/",
+      "asOf": "2026-12-15",
+      "availability": "В наличии · отправим со склада — по карточке выбранного красного варианта.",
+      "format": "Poker-size · Standard Index · Circle Back",
+      "material": "Бумажный картон с покрытием",
+      "finish": "Linoid Finish",
+      "who": "Нужна доступная универсальная колода с акцентом на веера и движения пакетами.",
+      "why": "Circle Back даёт хорошо различимый круговой рисунок в вращениях, а обычные лица сохраняют возможность изучать фокусы. Производитель описывает Tally-Ho как линию для кардистри; её цена в найденной карточке позволяет использовать колоду как рабочую.",
+      "tradeoff": "Circle Back и Fan Back — разные рисунки, а Orbit и MetalLuxe — отдельные выпуски. Linoid не делает карточные движения автоматическими и не означает водостойкость бумажной основы.",
+      "sources": [
+        {
+          "title": "CCCSTORE — Tally-Ho Circle Red, 649 ₽ и наличие",
+          "url": "https://cccstore.ru/product/karty-tally-ho-circle/"
+        },
+        {
+          "title": "Cartamundi — Tally-Ho, бумага, Linoid, Circle Back и Fan Back",
+          "url": "https://cartamundi.com/en/playing-card-brands/tally-ho/"
+        }
+      ]
+    },
+    {
+      "id": "cards-bicycle-standard-two-pack",
+      "name": "Bicycle Standard — комплект Red + Blue, 2 колоды, Standard Index",
+      "tier": "balanced",
+      "purpose": "Регулярные тренировки · резерв для показа",
+      "purposes": [
+        "training",
+        "magic",
+        "cardistry"
+      ],
+      "price": 1019,
+      "currency": "RUB",
+      "priceNote": "Цена за набор из двух колод, артикул 1033762-2. Это не цена одной колоды.",
+      "merchant": "GamesDealer",
+      "url": "https://gamesdealer.ru/catalog/karty/karty_igralnye_bicycle_standard_komplekt_iz_dvukh_kolod_krasnye_i_sinie/",
+      "sourceURL": "https://gamesdealer.ru/catalog/karty/karty_igralnye_bicycle_standard_komplekt_iz_dvukh_kolod_krasnye_i_sinie/",
+      "asOf": "2026-12-15",
+      "availability": "В наличии — по карточке набора.",
+      "format": "2 колоды poker-size · Standard Index · красная и синяя рубашки",
+      "material": "Бумажный картон с покрытием",
+      "finish": "Air-Cushion Finish",
+      "who": "Занимаешься несколько раз в неделю и хочешь чередовать две одинаковые по модели колоды.",
+      "why": "Две Standard закрывают практику и запас для показа без перехода к дорогому дизайну. Разные цвета коробок помогают не перепутать учебную и более свежую колоду. В найденном предложении набор стоит меньше, чем две одиночные колоды по 699 ₽ в другой карточке; доставку нужно сравнить отдельно.",
+      "tradeoff": "Набор не нужен, если ты пока только пробуешь хобби и уже имеешь исправную колоду. Для одного фокуса используй карты только из одной колоды: смешанные красные и синие рубашки сразу меняют условия метода.",
+      "sources": [
+        {
+          "title": "GamesDealer — Standard Red + Blue, артикул 1033762-2, 1 019 ₽ за две колоды",
+          "url": "https://gamesdealer.ru/catalog/karty/karty_igralnye_bicycle_standard_komplekt_iz_dvukh_kolod_krasnye_i_sinie/"
+        },
+        {
+          "title": "Bicycle / Cardtopia — Standard Rider Back, 2-Pack",
+          "url": "https://cardtopia.com/eu-en/copy-of-standard-rider-back-2-pack/"
+        },
+        {
+          "title": "Магазинчик карт Моряка — одиночная Standard для сравнения цены без доставки",
+          "url": "https://gambler-z.ru/shop/bicycle-standard/"
+        }
+      ]
+    },
+    {
+      "id": "cards-bee-standard-red",
+      "name": "Bee Standard — Red, ромбическая рубашка без рамки",
+      "tier": "balanced",
+      "purpose": "Тренировка тасовок · сравнение рисунка рубашки",
+      "purposes": [
+        "training",
+        "cardistry"
+      ],
+      "price": 739,
+      "currency": "RUB",
+      "priceNote": "Одна красная колода; у продавца название записано как «Bee Standart».",
+      "merchant": "CCCSTORE",
+      "url": "https://cccstore.ru/product/karty-bee-standart/",
+      "sourceURL": "https://cccstore.ru/product/karty-bee-standart/",
+      "asOf": "2026-12-15",
+      "availability": "В наличии · отправим со склада — по карточке.",
+      "format": "Poker-size · обычная Bee Standard",
+      "material": "Бумажный картон с покрытием",
+      "finish": "Фактурное покрытие USPCC; ромбический рисунок до края",
+      "who": "Базовый хват уже удобен и хочется попробовать рабочую колоду без белой рамки.",
+      "why": "Это ещё один доступный бумажный вариант для тасовок и движений. У Bee узнаваемая ромбическая рубашка без белой рамки: полезно сравнить её с рамкой Standard и понять, какой рисунок тебе приятнее видеть в раскладке.",
+      "tradeoff": "Для первого двойного переворота в нашем курсе проще оставаться на знакомой колоде с рамкой. Безрамочная Bee не заменяет ровного соединения двух карт. Не путай Standard с Jumbo Index, отдельными казино-выпусками или MetalLuxe.",
+      "sources": [
+        {
+          "title": "CCCSTORE — Bee Standard Red, материал, 739 ₽ и наличие",
+          "url": "https://cccstore.ru/product/karty-bee-standart/"
+        },
+        {
+          "title": "Bee / Cardtopia — классический ромбический рисунок без рамки",
+          "url": "https://cardtopia.com/na-en/bee/home/"
+        },
+        {
+          "title": "Bicycle / USPCC — карточная основа и покрытия брендов USPCC",
+          "url": "https://bicyclecards.com/custom-printing/"
+        }
+      ]
+    },
+    {
+      "id": "cards-bicycle-supreme-red",
+      "name": "Bicycle Supreme Line — Standard Index Red, обычная колода",
+      "tier": "balanced",
+      "purpose": "Кардистри · фокусы · проба более тонкого картона",
+      "purposes": [
+        "cardistry",
+        "magic",
+        "training"
+      ],
+      "price": 909,
+      "currency": "RUB",
+      "priceNote": "Цена обычной красной Standard Index, артикул 1043334-r. Формат и комплект сверь: поле размера у продавца обозначено противоречиво.",
+      "merchant": "GamesDealer",
+      "url": "https://gamesdealer.ru/catalog/karty/karty_bicycle_supreme_line_standard_index_red/",
+      "sourceURL": "https://gamesdealer.ru/catalog/karty/karty_bicycle_supreme_line_standard_index_red/",
+      "asOf": "2026-12-15",
+      "availability": "В наличии — по карточке; точный размер комплекта требует уточнения у продавца.",
+      "format": "Обычная Supreme Line; для курса выбирай poker-size около 63,5 × 88,9 мм",
+      "material": "Бумажный Crushed Stock · печать USPCC",
+      "finish": "Air-Cushion Finish · традиционное направление вырубки",
+      "who": "Хочется осознанно сравнить более тонкий картон с привычной Standard.",
+      "why": "DiFattaMagic описывает обычную Supreme Line как Rider Back на Crushed Stock с традиционной вырубкой и Air Cushion. Это понятный эксперимент с ощущениями колоды в умеренном бюджете. Для освоения новых уроков такая смена остаётся необязательной.",
+      "tradeoff": "У продавца поле размера говорит «Стандартные или Бридж», а описание комплектации не совпадает с текущей страницей создателя линейки. Перед заказом уточни размер и наличие 52 обычных карт; не выбирай Short Deck, Blank Face или специальный ассортимент. Число дополнительных gaff-карт не используй как критерий учебной покупки.",
+      "sources": [
+        {
+          "title": "GamesDealer — Supreme Line Red 1043334-r, 909 ₽; проверка противоречивых полей",
+          "url": "https://gamesdealer.ru/catalog/karty/karty_bicycle_supreme_line_standard_index_red/"
+        },
+        {
+          "title": "DiFattaMagic — обычная Supreme Line, основа, вырубка и покрытие",
+          "url": "https://difattamagic.com/bicycle-supreme-line-cf.html"
+        }
+      ]
+    },
+    {
+      "id": "cards-monarchs-red",
+      "name": "theory11 Red Monarchs — обычное красное издание",
+      "tier": "design",
+      "purpose": "Фокусы · аккуратный показ · подарок",
+      "purposes": [
+        "magic",
+        "collecting"
+      ],
+      "price": 1790,
+      "currency": "RUB",
+      "priceNote": "Одна колода Red Monarchs, артикул продавца T1104; не Prestige Edition и не подарочный набор.",
+      "merchant": "GamesDealer",
+      "url": "https://gamesdealer.ru/catalog/karty/karty_theory11_red_monarchs_245/",
+      "sourceURL": "https://gamesdealer.ru/catalog/karty/karty_theory11_red_monarchs_245/",
+      "asOf": "2026-12-15",
+      "availability": "В наличии — по карточке.",
+      "format": "Poker-size · Standard Index · Red Monarchs",
+      "material": "Бумага с покрытием; FSC-сертифицированная бумажная основа",
+      "finish": "Защитное покрытие карт; тиснение и золотая фольга на коробке",
+      "who": "Базовые движения уже устойчивы и нравится красное оформление для своего небольшого шоу.",
+      "why": "У Monarchs сохраняются читаемые масти и достоинства, а коробка и рисунок создают другой визуальный характер выступления. Производитель подтверждает бумажную основу и оформление именно красной версии. Выбор имеет смысл как личное предпочтение дизайна.",
+      "tradeoff": "Доплата не открывает новые приёмы: те же фокусы работают с Standard и Tally-Ho. Золотая фольга коробки не означает фольгирование всех карт. Сравнивай Red Monarchs с Red Monarchs, а не с редкими цветами и отдельным Prestige Edition.",
+      "sources": [
+        {
+          "title": "GamesDealer — Red Monarchs T1104, 1 790 ₽ и наличие",
+          "url": "https://gamesdealer.ru/catalog/karty/karty_theory11_red_monarchs_245/"
+        },
+        {
+          "title": "theory11 — Red Monarch, бумажная основа и оформление красного издания",
+          "url": "https://store.theory11.com/collections/playingcards-monarchs/products/red-monarch-playing-cards"
+        }
+      ]
+    },
+    {
+      "id": "cards-orbit-tally-ho-red",
+      "name": "Orbit × Tally-Ho Red — Thin Crushed Stock",
+      "tier": "design",
+      "purpose": "Кардистри · рисунок в движении · коллекция",
+      "purposes": [
+        "cardistry",
+        "collecting"
+      ],
+      "price": 1999,
+      "currency": "RUB",
+      "priceNote": "Одна красная колода Orbit × Tally-Ho; версия Black и обычная Circle Back — отдельные товары.",
+      "merchant": "CardsDealer",
+      "url": "https://cardsdealer.ru/orbit-x-tally-ho-red",
+      "sourceURL": "https://cardsdealer.ru/orbit-x-tally-ho-red",
+      "asOf": "2026-12-15",
+      "availability": "На складе — по прямой карточке Red.",
+      "format": "Poker-size · обычные масти и достоинства · авторские фигурные карты",
+      "material": "Бумажный Bicycle Thin Crushed Stock",
+      "finish": "Air-Cushion Finish по карточке продавца",
+      "who": "Уже знаешь, что предпочитаешь тонкий картон и хочешь конкретный дизайн Orbit.",
+      "why": "Официальная страница подтверждает Thin Crushed Stock и совместный дизайн Orbit / Tally-Ho. Это вариант для любимой связки и съёмки кардистри, когда выбор рисунка важен сам по себе. Для проверки техники по-прежнему можно пользоваться дешёвой рабочей колодой.",
+      "tradeoff": "Не приравнивай цену к лёгкости освоения. В комплекте заявлены дополнительные карты, включая double backer и дубликат восьмёрки пик: перед фокусами отдели их от 52 основных. Переход на этот картон может потребовать заново подобрать давление пальцев.",
+      "sources": [
+        {
+          "title": "CardsDealer — Orbit × Tally-Ho Red, 1 999 ₽ и статус «На складе»",
+          "url": "https://cardsdealer.ru/orbit-x-tally-ho-red"
+        },
+        {
+          "title": "Tally-Ho / Cardtopia — Orbit Red, Thin Crushed Stock и дополнительные карты",
+          "url": "https://cardtopia.com/na-en/tally-ho-orbit-red-playing-cards/"
+        }
+      ]
+    },
+    {
+      "id": "cards-theory11-piracy",
+      "name": "theory11 Piracy — оригинальное издание с двойной фольгой",
+      "tier": "collectible",
+      "purpose": "Коллекция · подарок · рассматривание дизайна",
+      "purposes": [
+        "collecting"
+      ],
+      "price": 3350,
+      "currency": "RUB",
+      "priceNote": "Одна колода Piracy, артикул T1166. Стоимость отражает конкретное предложение, а не обязательный бюджет продвинутого ученика.",
+      "merchant": "GamesDealer",
+      "url": "https://gamesdealer.ru/catalog/igralnye_karty/karty_theory11_piracy/",
+      "sourceURL": "https://gamesdealer.ru/catalog/igralnye_karty/karty_theory11_piracy/",
+      "asOf": "2026-12-15",
+      "availability": "В наличии — по карточке.",
+      "format": "Poker-size · авторские лица, масти и индексы",
+      "material": "Бумажная основа с покрытием; FSC-сертифицированная бумага",
+      "finish": "Фактурное тиснение; золотая и серебристая фольга на лицах и рубашках",
+      "who": "Нравится морской дизайн Peter McKinnon / theory11 и хочется отдельный предмет коллекции.",
+      "why": "В этом выпуске оплачивается особое оформление самих карт: двойная фольга и полностью авторская графика. Его разумно рассматривать как подарок или коллекционную покупку с заранее выбранным бюджетом.",
+      "tradeoff": "Это необязательная ветка хобби. Для многократной отработки мостика и падений продолжай использовать рабочую колоду. Перед показом проверь, насколько зрителю понятны необычные лица и как фольга отражает свет.",
+      "sources": [
+        {
+          "title": "GamesDealer — Piracy T1166, 3 350 ₽ и наличие",
+          "url": "https://gamesdealer.ru/catalog/igralnye_karty/karty_theory11_piracy/"
+        },
+        {
+          "title": "theory11 — Piracy, бумажная основа, авторская графика и двойная фольга",
+          "url": "https://store.theory11.com/products/piracy-playing-cards"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+/* One palette for lessons, editable Python and terminal examples. */
+.syn-keyword{color:#d8b4fe}
+.syn-string{color:#b6dfba}
+.syn-comment{color:#a2a8c4}
+.syn-number{color:#f4c18b}
+.syn-function,.syn-command{color:#a4d8ff}
+.syn-builtin,.syn-class{color:#91ded9}
+.syn-operator,.syn-punctuation{color:#d5d9ef}
+.syn-property,.syn-variable{color:#f4d58c}
+.syn-option{color:#d6b5fb}
+.syn-decorator{color:#f4b9d1}
+
+.code-highlight{position:relative;flex:1 1 0;min-width:0;align-self:stretch}
+.code-highlight .code-editor{position:relative;z-index:1;font-variant-ligatures:none;text-shadow:none}
+.code-highlight-layer{position:absolute;inset:0 auto auto 0;z-index:0;box-sizing:border-box;min-width:0;min-height:0;max-width:none;max-height:none;margin:0;border:0;border-radius:0;overflow:hidden;background:transparent;color:#e8e3fb;white-space:pre;overflow-wrap:normal;word-break:normal;pointer-events:none;user-select:none;font-variant-ligatures:none;text-rendering:auto}
+.code-highlight-layer span{font:inherit;letter-spacing:inherit}
+.code-highlight.is-ready:not(.is-composing) .code-editor{color:transparent;-webkit-text-fill-color:transparent;caret-color:#e4dcff}
+.code-highlight.is-ready:not(.is-composing) .code-editor::selection{background:rgba(160,139,234,.33);color:transparent;-webkit-text-fill-color:transparent}
+.code-highlight .code-editor::placeholder{color:#a2a8c4;-webkit-text-fill-color:#a2a8c4}
+.code-highlight.is-composing .code-highlight-layer{visibility:hidden}
+.code-highlight.is-composing .code-editor{color:#e8e3fb;-webkit-text-fill-color:#e8e3fb}
+@media(max-width:610px){.code-highlight .code-editor,.editor-body .line-numbers{font-size:16px}}
+@media(forced-colors:active){.code-highlight-layer{display:none}.code-highlight.is-ready:not(.is-composing) .code-editor,.code-highlight.is-composing .code-editor{color:CanvasText;-webkit-text-fill-color:CanvasText;caret-color:CanvasText}.code-highlight.is-ready:not(.is-composing) .code-editor::selection{color:HighlightText;-webkit-text-fill-color:HighlightText;background:Highlight}}
